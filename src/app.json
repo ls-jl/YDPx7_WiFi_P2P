@@ -1,7 +1,9 @@
 {
   "pages": {
     "index": "pages/index/index.vue",
-    "page": "pages/page/page.vue"
+    "topology": "pages/topology/topology.vue",
+    "diag": "pages/diag/diag.vue",
+    "chat": "pages/chat/chat.vue"
   },
   "options": {
       "style": {

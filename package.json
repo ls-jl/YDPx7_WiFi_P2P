@@ -2,6 +2,7 @@
   "name": "wifi_p2p",
   "appid": "8001781867143089",
   "version": "1.0.0",
+  "icon": "icon.png",
   "description": "hello",
   "quickjs": {
     "version": "20200705",
